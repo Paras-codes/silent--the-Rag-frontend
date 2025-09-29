@@ -2,7 +2,14 @@
 
 A modern Streamlit-based frontend for your RAG (Retrieval-Augmented Generation) application that allows users to upload PDF documents, ask questions, and manage their document collection.
 
-## 🚀 Features
+## � Related Repositories
+
+**Backend API**: This frontend requires the RAG backend server to function. You can find the backend implementation at:
+📡 **[RAG Backend Repository](https://github.com/Paras-codes/AskPdf.git)**
+
+> **Note**: Make sure to set up and run the backend server first before using this frontend application.
+
+## �🚀 Features
 
 - **📄 Document Upload**: Upload multiple PDF files with real-time processing feedback
 - **💬 Interactive Chat**: Ask questions about your documents with AI-powered responses

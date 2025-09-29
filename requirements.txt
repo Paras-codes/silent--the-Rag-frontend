@@ -1,0 +1,14 @@
+# Streamlit and web framework
+streamlit>=1.28.0
+
+# HTTP requests
+requests>=2.31.0
+
+# Date and time handling
+python-dateutil>=2.8.2
+
+# Type hints support
+typing-extensions>=4.7.1
+
+# Optional: for better error handling and logging
+loguru>=0.7.0
